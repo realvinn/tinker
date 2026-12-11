@@ -1,0 +1,17 @@
+{
+  "items": [
+    { "type": "chromeControl", "align": "left" },
+    { "type": "muteToggle", "align": "left" },
+
+    { "type": "albumArt", "align": "center" },
+    { "type": "nowPlaying", "maxLength": 42, "controls": false, "align": "center" },
+    { "type": "visualizer", "bars": 20, "realtime": true, "align": "center" },
+
+    { "type": "button", "icon": "discord", "align": "right", "tap": { "type": "toggleApp", "bundleId": "com.hnc.Discord" } },
+    { "type": "button", "icon": "claude", "align": "right", "tap": { "type": "toggleApp", "bundleId": "com.anthropic.claudefordesktop" }, "longTap": { "type": "toggleApp", "path": "/Applications/ChatGPT.app" } },
+    { "type": "button", "icon": "terminal", "align": "right", "tap": { "type": "toggleApp", "bundleId": "com.apple.Terminal" } },
+    { "type": "terminalColor", "align": "right" },
+
+    { "type": "clockBattery", "format": "HH:mm", "align": "right" }
+  ]
+}

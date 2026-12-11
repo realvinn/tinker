@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+  <key>CFBundleName</key><string>Tinker</string>
+  <key>CFBundleDisplayName</key><string>Tinker</string>
+  <key>CFBundleIdentifier</key><string>dev.tinker.app</string>
+  <key>CFBundleVersion</key><string>1</string>
+  <key>CFBundleShortVersionString</key><string>0.1.0</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>CFBundleExecutable</key><string>Tinker</string>
+  <key>CFBundleIconFile</key><string>AppIcon</string>
+  <key>LSMinimumSystemVersion</key><string>26.0</string>
+  <key>LSUIElement</key><true/>
+  <key>NSScreenCaptureUsageDescription</key><string>Always On Top shows a live copy of the window you pin, floating above your other windows, and Screen Tools reads the text, QR codes and colours of the part of the screen you select. Tinker captures only what you pin or select, only then, and nothing is recorded. To copy text, the part you select is sent to the OCR server you set in Settings, and nowhere else.</string>
+  <key>NSAudioCaptureUsageDescription</key><string>Per-App Audio sets each app's volume, mutes it or plays it through another speaker, and the Touch Bar visualizer moves with what's playing. Both work on the sound as it plays; nothing is recorded or sent anywhere.</string>
+  <key>NSAppleEventsUsageDescription</key><string>The Touch Bar shows and controls what's playing in Spotify, Music, Safari and Chrome, changes Terminal's colours, and runs the commands and scripts you put on it. Quick Actions asks Finder to empty the Trash and System Events to switch Dark Mode. Tinker sends other apps only the commands its buttons are set up for.</string>
+  <key>NSBluetoothAlwaysUsageDescription</key><string>Bluetooth Sleep switches Bluetooth off while the Mac sleeps and back on when it wakes, so headphones and speakers don't stay connected to a sleeping Mac. It doesn't connect to, scan for or read anything from your devices.</string>
+  <key>NSMicrophoneUsageDescription</key><string>Dictation listens to your microphone only while you are dictating, and streams what it hears to the speech server you set in Settings, which turns it into text where your cursor is. Tinker records and keeps nothing.</string>
+</dict></plist>
